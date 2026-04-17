@@ -1,0 +1,30 @@
+body {background-color: cyan;}
+.parr1{ 
+    color:bisque ;
+    text-align: right;
+    font-style: initial;
+    font-weight: 400;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: x-large;
+    line-height: 0cqmax;
+
+}
+.parr2{
+    color: aliceblue;
+    text-align: justify;
+    font-style: oblique;
+    font-weight: 200;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    line-height: 0cap;
+}
+#parr3{
+    color: blueviolet;
+    text-align: end;
+    font-style: italic;
+    font-weight: 800;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:xx-large;
+    line-height: 0cqh;
+}
+
